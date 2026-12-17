@@ -3,6 +3,7 @@ import 'day_02.dart';
 import 'day_03.dart';
 import 'day_04.dart';
 import 'day_05.dart';
+import 'day_06.dart';
 import '../util/aoc_file_reader.dart';
 
 abstract class DaySolver {
@@ -26,6 +27,7 @@ void runDaySolver({required int day, required bool useDemoInput}) {
     3 => Day03(input: input, useDemoInput: useDemoInput),
     4 => Day04(input: input, useDemoInput: useDemoInput),
     5 => Day05(input: input, useDemoInput: useDemoInput),
+    6 => Day06(input: input, useDemoInput: useDemoInput),
     _ => throw UnsupportedError('No solver is registered for day $day.'),
   };
 
